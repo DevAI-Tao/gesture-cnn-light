@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# 模型权重
+*.pth
+
+# 训练输出
+training_metrics.json
+训练曲线图.png
+
+# 数据集（仅保留目录结构，不上传图片）
+data_set/**/*
+!data_set/**/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
